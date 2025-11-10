@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wanderlust Travel - Explore The World</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-plane-departure"></i>
+                <span>Wanderlust Travel</span>
+            </div>
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+            <label for="menu-toggle" class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </label>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#destinations" class="nav-link">Destinations</a></li>
+                <li><a href="#packages" class="nav-link">Packages</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Discover Your Next Adventure</h1>
+            <p class="hero-subtitle">Explore the world's most beautiful destinations with us</p>
+            <a href="#packages" class="btn btn-primary">Explore Now</a>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <div class="feature-card">
+                <i class="fas fa-map-marked-alt"></i>
+                <h3>Best Destinations</h3>
+                <p>Handpicked locations around the globe</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-dollar-sign"></i>
+                <h3>Affordable Prices</h3>
+                <p>Great value packages for every budget</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-headset"></i>
+                <h3>24/7 Support</h3>
+                <p>We're here to help anytime, anywhere</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Destinations Section -->
+    <section id="destinations" class="destinations">
+        <div class="container">
+            <h2 class="section-title">Popular Destinations</h2>
+            <p class="section-subtitle">Explore breathtaking places around the world</p>
+            
+            <div class="destination-grid">
+                <div class="destination-card">
+                    <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=800&q=80" alt="Paris">
+                    <div class="destination-overlay">
+                        <h3>Paris, France</h3>
+                        <p>The City of Light</p>
+                        <a href="#" class="btn btn-small">Explore</a>
+                    </div>
+                </div>
+                <div class="destination-card">
+                    <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&q=80" alt="Mountains">
+                    <div class="destination-overlay">
+                        <h3>Swiss Alps</h3>
+                        <p>Majestic Mountains</p>
+                        <a href="#" class="btn btn-small">Explore</a>
+                    </div>
+                </div>
+                <div class="destination-card">
+                    <img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=800&q=80" alt="Maldives">
+                    <div class="destination-overlay">
+                        <h3>Maldives</h3>
+                        <p>Tropical Paradise</p>
+                        <a href="#" class="btn btn-small">Explore</a>
+                    </div>
+                </div>
+                <div class="destination-card">
+                    <img src="https://images.unsplash.com/photo-1513407030348-c983a97b98d8?w=800&q=80" alt="Japan">
+                    <div class="destination-overlay">
+                        <h3>Tokyo, Japan</h3>
+                        <p>Modern Meets Traditional</p>
+                        <a href="#" class="btn btn-small">Explore</a>
+                    </div>
+                </div>
+                <div class="destination-card">
+                    <img src="https://images.unsplash.com/photo-1523531294919-4bcd7c65e216?w=800&q=80" alt="Santorini">
+                    <div class="destination-overlay">
+                        <h3>Santorini, Greece</h3>
+                        <p>Island Beauty</p>
+                        <a href="#" class="btn btn-small">Explore</a>
+                    </div>
+                </div>
+                <div class="destination-card">
+                    <img src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=800&q=80" alt="Iceland">
+                    <div class="destination-overlay">
+                        <h3>Iceland</h3>
+                        <p>Land of Fire & Ice</p>
+                        <a href="#" class="btn btn-small">Explore</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Packages Section -->
+    <section id="packages" class="packages">
+        <div class="container">
+            <h2 class="section-title">Travel Packages</h2>
+            <p class="section-subtitle">Choose your perfect getaway</p>
+            
+            <div class="package-grid">
+                <div class="package-card">
+                    <div class="package-image">
+                        <img src="https://images.unsplash.com/photo-1488085061387-422e29b40080?w=800&q=80" alt="European Tour">
+                        <div class="package-badge">Popular</div>
+                    </div>
+                    <div class="package-content">
+                        <h3>European Explorer</h3>
+                        <div class="package-details">
+                            <span><i class="fas fa-calendar"></i> 10 Days</span>
+                            <span><i class="fas fa-users"></i> 2-15 People</span>
+                        </div>
+                        <p>Visit 5 amazing European cities including Paris, Rome, and Barcelona</p>
+                        <div class="package-footer">
+                            <div class="price">
+                                <span class="from">From</span>
+                                <span class="amount">$2,499</span>
+                            </div>
+                            <a href="#contact" class="btn btn-secondary">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="package-card">
+                    <div class="package-image">
+                        <img src="https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=800&q=80" alt="Beach Paradise">
+                        <div class="package-badge">Hot Deal</div>
+                    </div>
+                    <div class="package-content">
+                        <h3>Tropical Paradise</h3>
+                        <div class="package-details">
+                            <span><i class="fas fa-calendar"></i> 7 Days</span>
+                            <span><i class="fas fa-users"></i> 2-10 People</span>
+                        </div>
+                        <p>Relax on pristine beaches in Bali with luxury resort accommodation</p>
+                        <div class="package-footer">
+                            <div class="price">
+                                <span class="from">From</span>
+                                <span class="amount">$1,799</span>
+                            </div>
+                            <a href="#contact" class="btn btn-secondary">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="package-card">
+                    <div class="package-image">
+                        <img src="https://images.unsplash.com/photo-1527631746610-bca00a040d60?w=800&q=80" alt="Adventure">
+                        <div class="package-badge">Adventure</div>
+                    </div>
+                    <div class="package-content">
+                        <h3>Mountain Adventure</h3>
+                        <div class="package-details">
+                            <span><i class="fas fa-calendar"></i> 14 Days</span>
+                            <span><i class="fas fa-users"></i> 4-12 People</span>
+                        </div>
+                        <p>Trek through the Himalayas and experience breathtaking mountain views</p>
+                        <div class="package-footer">
+                            <div class="price">
+                                <span class="from">From</span>
+                                <span class="amount">$3,299</span>
+                            </div>
+                            <a href="#contact" class="btn btn-secondary">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>About Wanderlust Travel</h2>
+                    <p>With over 15 years of experience, we've been helping travelers discover the world's most incredible destinations. Our expert team curates unforgettable experiences tailored to your dreams.</p>
+                    <p>We believe travel is not just about visiting places, but creating memories that last a lifetime. Join thousands of satisfied travelers who have explored the world with us.</p>
+                    <div class="stats">
+                        <div class="stat-item">
+                            <h3>50K+</h3>
+                            <p>Happy Travelers</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>120+</h3>
+                            <p>Destinations</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>15+</h3>
+                            <p>Years Experience</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=800&q=80" alt="About Us">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="section-subtitle">Ready to start your journey? Contact us today!</p>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Address</h4>
+                            <p>Kenyatta Avenue, Nairobi, Kenya</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+254-725-621949</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>info@wanderlusttravel.com</p>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <form class="contact-form">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email" required>
+                    <input type="text" placeholder="Subject" required>
+                    <textarea rows="5" placeholder="Your Message" required></textarea>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Wanderlust Travel. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
